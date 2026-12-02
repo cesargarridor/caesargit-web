@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaesarGit · Cliente Git de escritorio, rápido y con cobaya</title>
+<meta name="description" content="CaesarGit es un cliente Git de escritorio gratuito y de código abierto para Windows, Linux y macOS: grafo de commits, staging por líneas, ramas, rebase interactivo y conflictos.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1a73ff">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="CaesarGit · Cliente Git de escritorio, rápido y con cobaya">
+<meta property="og:description" content="CaesarGit es un cliente Git de escritorio gratuito y de código abierto para Windows, Linux y macOS: grafo de commits, staging por líneas, ramas, rebase interactivo y conflictos.">
+<meta property="og:image" content="https://cesargarridor.github.io/caesargit-web/assets/cobaya.png">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/git.css">
+<script src="assets/theme.js"></script>
+</head>
+<body class="home">
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="32" height="32"><span>Caesar<b>Git</b></span></a>
+<nav class="main" aria-label="Principal"><a href="index.html#funciones">Funciones</a><a href="index.html#simulador">Simulador</a><a href="index.html#descarga">Descargar</a><a href="index.html#faq">Preguntas</a><a href="terms.html">Términos</a></nav>
+<button class="theme-btn" type="button"></button>
+<a class="btn line sm nav-dl" href="index.html#descarga">Descargar</a>
+</div></header>
+<main>
+<section class="hero2"><div class="wrap">
+<div class="cuy" id="cuy" role="button" tabindex="0" aria-label="La cobaya de CaesarGit: tócala"><span class="say" id="cuysay" aria-live="polite"></span><img src="assets/cobaya.png" alt="Cobaya, la mascota de CaesarGit" width="235" height="224"></div>
+<p class="cuy-hint">Tócala. Va, que no muerde.</p>
+<h1 class="mega">Git, <em>sin dolor</em> y con cobaya.</h1>
+<p class="lead">Un cliente Git de escritorio rápido y ligero (Tauri + Rust): grafo de commits, staging por hunks y líneas, ramas, stash, rebase interactivo y un panel de conflictos de verdad. Gratis y de código abierto.</p>
+<div class="btns"><a class="btn lg" data-dl-auto data-label="Descargar para {os}" href="#">Descargar para …</a><a class="btn ghost lg" href="#simulador">Probar el simulador</a></div>
+<p class="sub"><span data-dl-main-meta></span> Al descargar aceptas los <a href="terms.html">Términos y condiciones</a>.</p>
+<div class="checks"><span>Gratis y MIT</span><span>Sin telemetría</span><span>Windows, Linux y macOS</span></div>
+<div class="stage" id="simulador"><div id="sim" class="sim" aria-label="Simulador de CaesarGit"></div><noscript><p class="sub">Activa JavaScript para probar un CaesarGit simulado en tu navegador.</p></noscript></div>
+</div></section>
+<section class="band" id="funciones"><div class="wrap"><h2 class="t">Todo lo que haces con Git, <em>a un clic.</em></h2><p class="sub">Pensado para ir rápido y para que nunca pierdas el hilo de lo que está pasando en tu repo.</p><div class="bento">
+<div class="c w2"><i>01</i><h3>Grafo de commits</h3><p>Ramas en carriles de colores, etiquetas arrastrables, doble clic en una rama para hacer checkout y columnas que puedes ocultar o reordenar.</p></div>
+<div class="c"><i>02</i><h3>Staging fino</h3><p>Prepara archivos, hunks o líneas sueltas con diff lado a lado.</p></div>
+<div class="c"><i>03</i><h3>Conflictos</h3><p>Panel con vista de tres vías, acciones Current / Incoming y aviso en cuanto un pull, merge o rebase los provoca.</p></div>
+<div class="c"><i>04</i><h3>Rebase interactivo</h3><p>Reordena, edita, combina o descarta commits desde la interfaz.</p></div>
+<div class="c w2"><i>05</i><h3>Pestañas y vistas</h3><p>Varios repos a la vez, pestañas arriba o en vertical con ancho ajustable, densidad de texto y borradores del mensaje de commit que no se pierden.</p></div>
+<div class="c"><i>06</i><h3>Stash, blame y más</h3><p>Stash, historial de archivo, blame, cherry-pick, revert y reset.</p></div>
+<div class="c w2"><i>07</i><h3>Ligero y local</h3><p>Usa el <code>git</code> de tu sistema. Sin cuenta, sin nube y sin telemetría: tus repos no salen de tu equipo.</p></div>
+<div class="c"><i>08</i><h3>Se actualiza solo</h3><p>Las versiones se verifican con firma y siempre te pregunta antes de instalar.</p></div>
+</div></div></section>
+<section class="band alt" id="descargar"><div class="wrap"><span id="descarga"></span><h2 class="t">Descarga <em>CaesarGit.</em></h2><p class="sub">Instaladores para tu sistema. La descarga empieza directamente desde GitHub Releases.</p><div class="dl">
+<a data-dl="windows" href="#"><b>Windows</b><span>Instalador x64 (.exe)</span><span data-dl-size="windows"></span></a>
+<a data-dl="linux" href="#"><b>Linux</b><span>AppImage</span><span data-dl-size="linux"></span></a>
+<a data-dl="mac" href="#"><b>macOS</b><span>Instalador (.dmg)</span><span data-dl-size="mac"></span></a>
+</div>
+<p class="sub" style="margin-top:14px"><a data-dl-deb href="#">Ubuntu / Debian: paquete .deb</a> · <a href="https://github.com/cesargarridor/caesargit/releases">Todas las versiones</a> · <span data-dl-ver></span></p>
+<p class="sub" style="margin:0 auto">Si el botón de tu sistema no encuentra el archivo, te llevará a la página de versiones. Al descargar aceptas los <a href="terms.html">Términos y condiciones</a>. Haz siempre copia de seguridad de tus repositorios: ver <a href="disclaimer.html">exención de responsabilidad</a>.</p></div></section>
+<section class="band" id="faq"><div class="wrap"><h2 class="t">Preguntas <em>frecuentes.</em></h2><div class="faq2">
+<details><summary>¿Es gratis?</summary><p>Sí. CaesarGit es gratuito y de código abierto bajo licencia MIT.</p></details>
+<details><summary>¿Necesito tener Git instalado?</summary><p>Sí: CaesarGit es una interfaz sobre el <code>git</code> de tu sistema. Puedes elegir otra ruta de git en Preferencias.</p></details>
+<details><summary>¿Envía mis datos o repositorios a algún sitio?</summary><p>No. Cero telemetría. Solo consulta GitHub Releases para buscar actualizaciones, y siempre te pregunta antes de instalar.</p></details>
+<details><summary>¿Y si pierdo datos o rompo un repo?</summary><p>CaesarGit ejecuta comandos de Git reales (reset, rebase, push forzado…) con tus permisos. Se ofrece «tal cual» y no me hago responsable de pérdidas de datos. Lee la <a href="disclaimer.html">exención de responsabilidad</a> y mantén copias de seguridad.</p></details>
+<details><summary>¿Qué dice la cobaya?</summary><p>Cuy cuy y tal.</p></details>
+</div></div></section>
+<section class="cta2"><h2>Menos comandos. <em>Más cuy cuy.</em></h2><div class="btns"><a class="btn lg" data-dl-auto data-label="Descargar para {os}" href="#">Descargar para …</a><a class="btn ghost lg" href="https://github.com/cesargarridor/caesargit">Ver el código</a></div></section>
+</main>
+<footer><div class="wrap">
+<p>CaesarGit es software libre (licencia MIT) y se ofrece «tal cual», sin garantía de ningún tipo. Esta web es estática, sin cookies, sin trackers y sin telemetría.</p>
+<p><a href="terms.html">Términos y condiciones</a> · <a href="disclaimer.html">Exención de responsabilidad</a> · <a href="privacy.html">Privacidad</a> · <a href="legal.html">Aviso legal</a> · <a href="https://github.com/cesargarridor/caesargit">Código en GitHub</a></p>
+<p>© 2026 CaesarGit · Cesar Garrido</p>
+</div></footer>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/sim.js"></script>
+<script src="assets/cuy.js"></script>
+</body>
+</html>
